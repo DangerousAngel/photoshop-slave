@@ -13,8 +13,8 @@ dist/
 **/dist/
 
 # User uploads & logs
-photoshop-slave/static/uploads/*
-!photoshop-slave/static/uploads/.gitkeep
+static/uploads/*
+!static/uploads/.gitkeep
 *.log
 npm-debug.log*
 
