@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment & Secrets
+.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs
+dist/
+**/dist/
+
+# User uploads & logs
+photoshop-slave/static/uploads/*
+!photoshop-slave/static/uploads/.gitkeep
+*.log
+npm-debug.log*
+
+# Local IDE / Agent config
+.agents/
+.vscode/
+.DS_Store
+Thumbs.db

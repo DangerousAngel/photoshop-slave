@@ -1,0 +1,31 @@
+{
+  "name": "photoshop-slave",
+  "version": "2.0.0",
+  "description": "AI Photoshop Agent — powered by @alisaitteke/photoshop-mcp",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build:ui": "vite build",
+    "dev:ui": "vite"
+  },
+  "dependencies": {
+    "@alisaitteke/photoshop-mcp": "^1.7.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "glisse": "^1.0.2",
+    "multer": "^1.4.5-lts.1",
+    "node-fetch": "^3.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.33.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
